@@ -13,7 +13,7 @@
     <groupId>com.javafleet</groupId>
     <artifactId>angular-demo</artifactId>
     <version>1.0.0</version>
-    <n>Angular Demo</n>
+    <name>Angular Demo</name>
     <description>Spring Boot Backend mit Angular Frontend</description>
     <properties>
         <java.version>21</java.version>

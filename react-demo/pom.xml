@@ -15,7 +15,7 @@
     <groupId>com.javafleet</groupId>
     <artifactId>react-demo</artifactId>
     <version>1.0.0</version>
-    <n>React Demo</n>
+    <name>React Demo</name>
     <description>Spring Boot Backend mit React Frontend</description>
     
     <properties>
