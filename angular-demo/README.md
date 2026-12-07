@@ -11,21 +11,22 @@ mvn spring-boot:run
 
 ### Frontend Setup (einmalig)
 
-Angular muss mit der Angular CLI erstellt werden:
+Der Ordner `frontend` ist **nicht im Repository enthalten** – das Angular-Projekt erzeugst du mit der Angular CLI
+(im Ordner `angular-demo` ausführen):
 
 ```bash
-cd frontend
-npm install -g @angular/cli
-ng new . --routing=false --style=css --skip-git
-npm install
+npx -p @angular/cli@17 ng new frontend --routing=false --style=css --skip-git --standalone=false
 ```
+
+`--standalone=false` erzeugt die klassische Struktur mit `app.module.ts`, auf die sich die Schritte unten beziehen
+(Angular 17, wie im Kurs).
 
 Dann `src/app` mit den Beispiel-Komponenten ersetzen (siehe Anleitung unten).
 
 ### Frontend starten
 ```bash
 cd frontend
-ng serve
+npm start
 ```
 
 Öffne: `http://localhost:4200`

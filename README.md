@@ -24,9 +24,9 @@ Von **Java Fleet** - Spring Boot Aufbau Kurs Tag 10
 ```
 tag10-springAufbau-frontend-demos/
 ├── pom.xml                    ← PARENT POM (Multi-Module!)
-├── react-demo/                ← React Module
-├── vue-demo/                  ← Vue.js Module
-└── angular-demo/              ← Angular Module
+├── react-demo/                ← React Module (Backend + frontend/)
+├── vue-demo/                  ← Vue.js Module (Backend + frontend/)
+└── angular-demo/              ← Angular Module (nur Backend, Frontend per Anleitung)
 ```
 
 **Ein Befehl baut alles:** `mvn clean install` im Root-Verzeichnis!
@@ -74,11 +74,11 @@ npm run dev
 ```
 
 #### Angular:
+Für Angular liegt **nur das Backend** im Repository – einen Ordner `angular-demo/frontend` gibt es nicht.
+Das Frontend erzeugst du selbst mit der Angular CLI; die Schritte und den kompletten Code findest du in
+[`angular-demo/README.md`](angular-demo/README.md). Das Backend kannst du sofort testen:
 ```bash
-cd angular-demo/frontend
-npm install
-npm start
-# Öffne: http://localhost:4200
+curl http://localhost:8082/api/persons
 ```
 
 ---
@@ -229,7 +229,7 @@ Du kannst alle 3 Backends parallel starten (verschiedene Ports 8080/8081/8082) u
 # Backend starten
 mvn spring-boot:run
 
-# In anderem Terminal:
+# In anderem Terminal (React 8080, Vue 8081, Angular 8082):
 curl http://localhost:8080/api/persons
 ```
 
